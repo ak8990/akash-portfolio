@@ -1,0 +1,7 @@
+[build]
+  # The Vite + React app lives in a subfolder of the repository.
+  base = "Portfolio_React"
+  # Install dependencies first so the `vite` binary is available.
+  command = "npm install && npm run build"
+  # Relative to the base directory.
+  publish = "dist"
